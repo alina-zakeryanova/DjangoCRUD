@@ -2,7 +2,7 @@
 
 A Django web application on top of a PostgreSQL database that stores disease records across countries: diseases and their types, the countries where they were discovered, doctors and their specializations, patients, and case reports filed by public servants.
 
-Course project for **Database Systems** at Nazarbayev University (Fall 2024). The database schema was provided by the course; I built the Django application on top of it.
+Course project for **Database Systems** at Nazarbayev University. The database schema was provided by the course; I built the Django application on top of it.
 
 ## Features
 
